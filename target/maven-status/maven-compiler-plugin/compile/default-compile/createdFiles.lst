@@ -1,0 +1,6 @@
+vn\edu\gdu\lab6_spring_rest\dto\BookCreateDto.class
+vn\edu\gdu\lab6_spring_rest\dto\BookResponseDto.class
+vn\edu\gdu\lab6_spring_rest\mapper\BookMapper.class
+vn\edu\gdu\lab6_spring_rest\entity\Book.class
+vn\edu\gdu\lab6_spring_rest\Lab6SpringRestApplication.class
+vn\edu\gdu\lab6_spring_rest\mapper\BookMapperImpl.class
